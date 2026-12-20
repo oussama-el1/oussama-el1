@@ -1,65 +1,37 @@
-### Hello World, I'm Oussama El Hadraoui
+# Oussama El Hadraoui
 
-<h1 align="center">
-  <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Earth.gif" width="24px">
-  𝐇𝐞𝐥𝐥𝐨, &lt;𝚌𝚘𝚍𝚎𝚛𝚜/&gt; !
-  <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Hi.gif" width="40px" />
-</h1>
+**Software engineer: full-stack web apps end to end, with C/C++ systems programming underneath.**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oussama-el1&label=VIEWS&color=0078d7&style=flat-square" alt="oussama-el1" />
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/oussama-el1?label=Followers&style=social">
-  <img src="https://img.shields.io/github/stars/oussama-el1?label=Stars&style=social" alt="Total Stars">
-</p>
+I completed the Common Core at **1337 (42 Network)** and hold the **ALX Software Engineering** back-end
+certificate. I'm looking for a **software engineering internship**: full-stack web, back-end or systems.
+
+[Portfolio](https://oussamaelhadraoui.dev) · [LinkedIn](https://linkedin.com/in/oussama-el-hadraoui) · [Email](mailto:oelhadraoui8@gmail.com)
 
 ---
 
-<img align="right" height="230" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Coding Illustration">
+### Selected work
 
-- 🔭 I’m currently working on **Web Development & Systems**
-- 👯 I’m looking to collaborate on **Backend Architectures**
-- 💬 Ask me about anything [here](https://github.com/oussama-el1/oussama-el1/issues)!
-- 😄 Pronouns: **He/Him**
+| Project | What it is | Built with |
+|---|---|---|
+| **[Evalune](https://evalune.me)**<br><sub>[case study](https://oussamaelhadraoui.dev/evalune.html)</sub> | A live online exam platform: exam import, secure exam mode, live monitoring and AI-assisted grading. My final 42 Common Core project, in a team of 4. I wrote the spec and built authentication, organizations, invitations, real-time notifications and secure uploads, from the React pages to the NestJS modules. | TypeScript · NestJS · React · PostgreSQL · Prisma · Redis · Socket.IO · Docker |
+| **[webserv](https://github.com/oussama-el1/webserver)**<br><sub>[run it live](https://oussamaelhadraoui.dev/#lab-web)</sub> | An NGINX-like HTTP/1.1 web server written from scratch: event-driven, one process serving many clients, with CGI, uploads and virtual servers. | C++98 · Linux · Networking |
+| **[minishell](https://github.com/oussama-el1/minishell)**<br><sub>[run it live](https://oussamaelhadraoui.dev/#lab-shell)</sub> | A Bash-like shell, built in a pair. I wrote the execution side: pipes, redirections, heredocs, `&&` / `\|\|`, subshells, built-ins and signal handling. | C · Unix · Process management |
+| **[cub3D](https://github.com/oussama-el1/Cub3d)**<br><sub>[play it](https://oussamaelhadraoui.dev/play/cub3d/)</sub> | A first-person 3D raycasting engine, built in a pair. I wrote the engine; it runs in the browser compiled to WebAssembly. | C · MLX42 · WebAssembly |
+| **[Inception](https://github.com/oussama-el1/inception)** | A small Docker infrastructure: NGINX with TLS in front of WordPress and MariaDB, each in its own container. | Docker · Docker Compose · NGINX · TLS |
+| **[Event Booking API](https://github.com/oussama-el1/Event-app-server)** | A REST API with JWT auth and Redis-based logout, ticket purchase with seat booking and QR codes, and emails sent through a background queue. | Node.js · Express · MongoDB · Redis · Bull |
 
-<br/>
+The webserv and minishell demos boot a small Linux machine inside your browser, so nothing you type reaches a server.
 
-### 🛠 Languages and Tools
+### Toolbox
 
-<p align="left">
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" title="C++"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" title="Node.js"></code>
-  <code><img height="40" src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/flask-logo-icon.png" title="Flask"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" title="Docker"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" title="MongoDB"></code>
-  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git"></code>
-</p>
+**Languages:** C · C++ · TypeScript · JavaScript · Python · SQL · Bash<br>
+**Back end and data:** NestJS · Node.js · Express · REST · Socket.IO · PostgreSQL · Prisma · MongoDB · MariaDB · Redis<br>
+**Front end:** React · Vite · Tailwind CSS<br>
+**Systems and DevOps:** Linux · Docker · Docker Compose · NGINX · TLS · Git · Make
 
-<br/>
+### Education
 
-### 🔥 Contribution Streak
-
-<p align="center">
-  <a href="https://github.com/oussama-el1/github-readme-streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=oussama-el1&theme=tokyonight" alt="My Streak" />
-  </a>
-</p>
-
-### ⚙️ GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=oussama-el1&show_icons=true&theme=vue-light&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=oussama-el1&layout=compact&exclude_lang=java+r&theme=vue-light" />
-</p>
-
-<p align="center">
-  ⬇ Scroll down to see <a href="https://github.com/oussama-el1?tab=repositories">my repos</a>! ⭐ Stars are appreciated!
-</p>
-
----
-
-<div align="center">
-  Developed by <a href="https://github.com/oussama-el1">Oussama ELhadraoui</a>
-</div>
+- **1337 Coding School (42 Network)**, Software Engineering Common Core, 2024 – 2026 ·
+  [Level 12 badge](https://www.credly.com/org/42/badge/42-cursus-junior-developer-level-12)
+- **ALX Africa**, Software Engineering Programme, back-end specialization, 2023 – 2024 ·
+  [certificate](https://savanna.alxafrica.com/certificates/9NCXx2yzTm)
