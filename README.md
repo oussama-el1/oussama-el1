@@ -15,14 +15,17 @@
   <a href="https://oussamaelhadraoui.dev/evalune.html"><img src="assets/card-evalune.svg" width="49%" alt="Evalune: a live online exam platform, my final 42 Common Core project. I wrote the spec and built auth, organizations and real-time notifications. TypeScript, NestJS, React, PostgreSQL. Live at evalune.me."></a>
   <a href="https://oussamaelhadraoui.dev/#lab-web"><img src="assets/card-webserv.svg" width="49%" alt="HTTP server (webserv): an NGINX-like web server written from scratch in C++98, event-driven. Run it live in your browser."></a>
 </p>
+<p align="center"><sub><b>Evalune</b>: <a href="https://evalune.me">live</a> · <a href="https://oussamaelhadraoui.dev/evalune.html">case study</a> · <a href="https://github.com/oussama-el1/Evalune">code</a> &nbsp;&nbsp;|&nbsp;&nbsp; <b>webserv</b>: <a href="https://oussamaelhadraoui.dev/#lab-web">run it live</a> · <a href="https://github.com/oussama-el1/webserver">code</a></sub></p>
 <p align="center">
   <a href="https://oussamaelhadraoui.dev/#lab-shell"><img src="assets/card-minishell.svg" width="49%" alt="Unix shell (minishell): a Bash-like shell in C, built in a pair; I wrote the execution side. Run it live in your browser."></a>
   <a href="https://oussamaelhadraoui.dev/play/cub3d/"><img src="assets/card-cub3d.svg" width="49%" alt="cub3D: a first-person 3D raycasting engine in C, built in a pair; I wrote the engine. Play it in your browser."></a>
 </p>
+<p align="center"><sub><b>minishell</b>: <a href="https://oussamaelhadraoui.dev/#lab-shell">run it live</a> · <a href="https://github.com/oussama-el1/minishell">code</a> &nbsp;&nbsp;|&nbsp;&nbsp; <b>cub3D</b>: <a href="https://oussamaelhadraoui.dev/play/cub3d/">play it</a> · <a href="https://github.com/oussama-el1/Cub3d">code</a></sub></p>
 <p align="center">
   <a href="https://github.com/oussama-el1/inception"><img src="assets/card-inception.svg" width="49%" alt="Docker infrastructure (Inception): NGINX with TLS in front of WordPress and MariaDB, each in its own container."></a>
   <a href="https://github.com/oussama-el1/Event-app-server"><img src="assets/card-booking.svg" width="49%" alt="Event Booking API: Node.js, Express, MongoDB, Redis and Bull. JWT auth with Redis logout, tickets, seats, QR codes and queued emails."></a>
 </p>
+<p align="center"><sub><b>Inception</b>: <a href="https://github.com/oussama-el1/inception">code</a> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Event Booking API</b>: <a href="https://github.com/oussama-el1/Event-app-server">code</a></sub></p>
 
 <p align="center"><sub>The webserv and minishell demos boot a small Linux machine inside your browser, so nothing you type reaches a server.</sub></p>
 
