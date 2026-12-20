@@ -31,6 +31,15 @@
 
 <br>
 
+<img src="assets/title-writing.svg" width="100%" alt="I write it down: guides I wrote while learning, published on GitBook">
+
+<p align="center">
+  <a href="https://dexter-13.gitbook.io/oussama-elhadraoui"><img src="assets/guide-docker.svg" width="49%" alt="Docker, from the kernel up: a 7-chapter guide on how containers really work, from Linux namespaces and cgroups to the runtime chain, Docker networking and storage, and Docker Compose."></a>
+  <a href="https://dexter-13.gitbook.io/oussama-elhadraoui/networking"><img src="assets/guide-networking.svg" width="49%" alt="Networking, a journey: a 4-chapter guide written during the school's networking project, covering the building blocks of a network, the Internet Protocol, TCP in depth and the TCP/IP suite."></a>
+</p>
+
+<br>
+
 <img src="assets/title-toolbox.svg" width="100%" alt="My toolbox">
 
 <img src="assets/toolbox.svg" width="100%" alt="Languages: C, C++, TypeScript, JavaScript, Python, SQL, Bash. Back end and data: NestJS, Node.js, Express, REST, Socket.IO, PostgreSQL, Prisma, MongoDB, MariaDB, Redis. Front end: React, Vite, Tailwind CSS, HTML, CSS. Systems and DevOps: Linux, Docker, Docker Compose, NGINX, TLS, Git, Make, networking, multithreading.">

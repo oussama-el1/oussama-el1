@@ -519,6 +519,42 @@ def back_cover():
                              "linkedin.com/in/oussama-el-hadraoui. Open to internships.")
 
 
+# ======================================================================== writing: the two guides
+def booklet(name, title, sub, lede, chapters, colour, rot, kicker):
+    W, H = 640, 540
+    s = Svg(W, H)
+    cx, cy = W / 2, H / 2
+    s.add(f'<g transform="rotate({rot} {cx} {cy})">')
+    x0, y0, x1, y1 = 34, 34, W - 40, H - 40
+    s.add(f'<rect x="{x0 + 9}" y="{y0 + 9}" width="{x1 - x0}" height="{y1 - y0}" rx="10" fill="{INK}"/>')
+    s.add(f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" rx="10" fill="{colour}" stroke="{INK}" stroke-width="3"/>')
+    s.add(f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" rx="10" filter="url(#grain)"/>')
+    s.add(f'<rect x="{x0}" y="{y0}" width="30" height="{y1 - y0}" rx="6" fill="{INK}"/>')
+    for yy in range(int(y0) + 22, int(y1) - 12, 26):
+        s.add(f'<circle cx="{x0 + 15}" cy="{yy}" r="4.5" fill="{SHEET}"/>')
+    tx = x0 + 56
+    s.text(tx, y0 + 44, kicker, "mono", 13, INK_SOFT, spacing=2)
+    s.text(tx, y0 + 104, title, "anton", 56, INK)
+    s.text(tx + measure("anton", 56, title) + 14, y0 + 102, sub, "serif-i", 32, INK)
+    y = y0 + 140
+    for line in lede:
+        s.text(tx, y, line, "serif", 20, INK_SOFT); y += 24
+    bx, by, bw = tx, y + 2, x1 - tx - 28
+    bh = 16 + 23 * len(chapters)
+    s.add(f'<rect x="{bx}" y="{by}" width="{bw}" height="{bh}" fill="{SHEET}" stroke="{INK}" stroke-width="1.8"/>')
+    for k, ch in enumerate(chapters):
+        ly = by + 30 + 23 * k
+        s.add(f'<line x1="{bx + 1}" y1="{ly + 6}" x2="{bx + bw - 1}" y2="{ly + 6}" stroke="{BLUE}" stroke-opacity=".18"/>')
+        s.text(bx + 14, ly, f"{k + 1}.", "mono-b", 13, INK)
+        s.text(bx + 38, ly, ch, "mono", 13, INK)
+    py = by + bh + 22
+    s.add(f'<rect x="{tx}" y="{py}" width="190" height="38" rx="19" fill="{INK}"/>')
+    s.text(tx + 95, py + 25, "READ THE GUIDE ↗", "mono-b", 13, YELLOW, "middle", spacing=1.2)
+    s.add("</g>")
+    tape(s, W - 150, 40, 110, 28, 5 if rot < 0 else -4)
+    s.save(f"guide-{name}.svg", f"{title} {sub}: {' '.join(lede)} Chapters: {', '.join(chapters)}.")
+
+
 if __name__ == "__main__":
     hero()
     section_title("title-projects.svg", "selected", "PROJECTS", ("2023 — 2026", "1337 · ALX · team"),
@@ -533,3 +569,13 @@ if __name__ == "__main__":
     button("email", "EMAIL", SHEET, 170)
     button("resume", "RESUME ↓", SHEET, 200)
     back_cover()
+    section_title("title-writing.svg", "I write it", "DOWN", ("guides I wrote", "while learning"), ("published on", "GitBook"))
+    booklet("docker", "DOCKER", "from the kernel up",
+            ["Not a usage guide: how containers really work,", "from namespaces and cgroups to the runtime chain."],
+            ["Virtualization vs containerization", "Linux kernel primitives", "The Docker engine architecture",
+             "Images & containers at runtime", "Networking & storage", "Dockerizing applications",
+             "Orchestration with Docker Compose"], YELLOW, -1.2, "GUIDE · 7 CHAPTERS · GITBOOK")
+    booklet("networking", "NETWORKING", "a journey",
+            ["Written during the school's networking project:", "the building blocks of a network, then IP and TCP."],
+            ["Introduction to networking", "The Internet Protocol (IP)", "Deep dive into TCP",
+             "The TCP/IP protocol suite"], KRAFT, 1.1, "GUIDE · 4 CHAPTERS · GITBOOK")
