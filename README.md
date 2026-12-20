@@ -1,37 +1,48 @@
-# Oussama El Hadraoui
+<a href="https://oussamaelhadraoui.dev"><img src="assets/hero.svg" width="100%" alt="Oussama El Hadraoui, software engineer. From the button to the server: I build web apps end to end, from the React button to the NestJS API, and work one layer down in C/C++ systems programming on Linux. Open to a software engineering internship."></a>
 
-**Software engineer: full-stack web apps end to end, with C/C++ systems programming underneath.**
+<p align="center">
+  <a href="https://oussamaelhadraoui.dev"><img src="assets/btn-portfolio.svg" height="56" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/oussama-el-hadraoui"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"></a>
+  <a href="mailto:oelhadraoui8@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email"></a>
+  <a href="https://oussamaelhadraoui.dev/assets/resume.pdf"><img src="assets/btn-resume.svg" height="56" alt="Resume (PDF)"></a>
+</p>
 
-I completed the Common Core at **1337 (42 Network)** and hold the **ALX Software Engineering** back-end
-certificate. I'm looking for a **software engineering internship**: full-stack web, back-end or systems.
+<br>
 
-[Portfolio](https://oussamaelhadraoui.dev) · [LinkedIn](https://linkedin.com/in/oussama-el-hadraoui) · [Email](mailto:oelhadraoui8@gmail.com)
+<img src="assets/title-projects.svg" width="100%" alt="Selected projects">
 
----
+<p align="center">
+  <a href="https://oussamaelhadraoui.dev/evalune.html"><img src="assets/card-evalune.svg" width="49%" alt="Evalune: a live online exam platform, my final 42 Common Core project. I wrote the spec and built auth, organizations and real-time notifications. TypeScript, NestJS, React, PostgreSQL. Live at evalune.me."></a>
+  <a href="https://oussamaelhadraoui.dev/#lab-web"><img src="assets/card-webserv.svg" width="49%" alt="HTTP server (webserv): an NGINX-like web server written from scratch in C++98, event-driven. Run it live in your browser."></a>
+</p>
+<p align="center">
+  <a href="https://oussamaelhadraoui.dev/#lab-shell"><img src="assets/card-minishell.svg" width="49%" alt="Unix shell (minishell): a Bash-like shell in C, built in a pair; I wrote the execution side. Run it live in your browser."></a>
+  <a href="https://oussamaelhadraoui.dev/play/cub3d/"><img src="assets/card-cub3d.svg" width="49%" alt="cub3D: a first-person 3D raycasting engine in C, built in a pair; I wrote the engine. Play it in your browser."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/oussama-el1/inception"><img src="assets/card-inception.svg" width="49%" alt="Docker infrastructure (Inception): NGINX with TLS in front of WordPress and MariaDB, each in its own container."></a>
+  <a href="https://github.com/oussama-el1/Event-app-server"><img src="assets/card-booking.svg" width="49%" alt="Event Booking API: Node.js, Express, MongoDB, Redis and Bull. JWT auth with Redis logout, tickets, seats, QR codes and queued emails."></a>
+</p>
 
-### Selected work
+<p align="center"><sub>The webserv and minishell demos boot a small Linux machine inside your browser, so nothing you type reaches a server.</sub></p>
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[Evalune](https://evalune.me)**<br><sub>[case study](https://oussamaelhadraoui.dev/evalune.html)</sub> | A live online exam platform: exam import, secure exam mode, live monitoring and AI-assisted grading. My final 42 Common Core project, in a team of 4. I wrote the spec and built authentication, organizations, invitations, real-time notifications and secure uploads, from the React pages to the NestJS modules. | TypeScript · NestJS · React · PostgreSQL · Prisma · Redis · Socket.IO · Docker |
-| **[webserv](https://github.com/oussama-el1/webserver)**<br><sub>[run it live](https://oussamaelhadraoui.dev/#lab-web)</sub> | An NGINX-like HTTP/1.1 web server written from scratch: event-driven, one process serving many clients, with CGI, uploads and virtual servers. | C++98 · Linux · Networking |
-| **[minishell](https://github.com/oussama-el1/minishell)**<br><sub>[run it live](https://oussamaelhadraoui.dev/#lab-shell)</sub> | A Bash-like shell, built in a pair. I wrote the execution side: pipes, redirections, heredocs, `&&` / `\|\|`, subshells, built-ins and signal handling. | C · Unix · Process management |
-| **[cub3D](https://github.com/oussama-el1/Cub3d)**<br><sub>[play it](https://oussamaelhadraoui.dev/play/cub3d/)</sub> | A first-person 3D raycasting engine, built in a pair. I wrote the engine; it runs in the browser compiled to WebAssembly. | C · MLX42 · WebAssembly |
-| **[Inception](https://github.com/oussama-el1/inception)** | A small Docker infrastructure: NGINX with TLS in front of WordPress and MariaDB, each in its own container. | Docker · Docker Compose · NGINX · TLS |
-| **[Event Booking API](https://github.com/oussama-el1/Event-app-server)** | A REST API with JWT auth and Redis-based logout, ticket purchase with seat booking and QR codes, and emails sent through a background queue. | Node.js · Express · MongoDB · Redis · Bull |
+<br>
 
-The webserv and minishell demos boot a small Linux machine inside your browser, so nothing you type reaches a server.
+<img src="assets/title-toolbox.svg" width="100%" alt="My toolbox">
 
-### Toolbox
+<img src="assets/toolbox.svg" width="100%" alt="Languages: C, C++, TypeScript, JavaScript, Python, SQL, Bash. Back end and data: NestJS, Node.js, Express, REST, Socket.IO, PostgreSQL, Prisma, MongoDB, MariaDB, Redis. Front end: React, Vite, Tailwind CSS, HTML, CSS. Systems and DevOps: Linux, Docker, Docker Compose, NGINX, TLS, Git, Make, networking, multithreading.">
 
-**Languages:** C · C++ · TypeScript · JavaScript · Python · SQL · Bash<br>
-**Back end and data:** NestJS · Node.js · Express · REST · Socket.IO · PostgreSQL · Prisma · MongoDB · MariaDB · Redis<br>
-**Front end:** React · Vite · Tailwind CSS<br>
-**Systems and DevOps:** Linux · Docker · Docker Compose · NGINX · TLS · Git · Make
+<br>
 
-### Education
+<img src="assets/title-school.svg" width="100%" alt="Where I learned">
 
-- **1337 Coding School (42 Network)**, Software Engineering Common Core, 2024 – 2026 ·
-  [Level 12 badge](https://www.credly.com/org/42/badge/42-cursus-junior-developer-level-12)
-- **ALX Africa**, Software Engineering Programme, back-end specialization, 2023 – 2024 ·
-  [certificate](https://savanna.alxafrica.com/certificates/9NCXx2yzTm)
+<p align="center">
+  <a href="https://www.credly.com/org/42/badge/42-cursus-junior-developer-level-12"><img src="assets/school-1337.svg" width="49%" alt="1337 Coding School (42 Network): Common Core, software engineering, completed at level 12, 2024 to 2026. View the badge."></a>
+  <a href="https://savanna.alxafrica.com/certificates/9NCXx2yzTm"><img src="assets/school-alx.svg" width="49%" alt="ALX Africa: Software Engineering Programme, back-end specialization certificate, 2023 to 2024. View the certificate."></a>
+</p>
+
+<br>
+
+<a href="mailto:oelhadraoui8@gmail.com"><img src="assets/back-cover.svg" width="100%" alt="Let's build something. oussamaelhadraoui.dev, oelhadraoui8@gmail.com, linkedin.com/in/oussama-el-hadraoui. Open to internships."></a>
+
+<!-- The images in assets/ are generated by scripts/make-assets.py. -->
